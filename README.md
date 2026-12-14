@@ -1,16 +1,56 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Student Management App
 
-Currently, two official plugins are available:
+A student management application developed using
+React.js, JavaScript and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Add new students
+- View student details
+- Delete student records
+- Search students by name
+- Display total number of students
+- Calculate average marks
+- Reusable React components
+- Dynamic list rendering
+- Conditional rendering
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## React Concepts
+
+- Components
+- Props
+- useState Hook
+- Event Handling
+- Conditional Rendering
+- Array map() and filter()
+
+## Installation
+
+1. Clone the repository:
+
+   git clone https://github.com/Putta-Paandu/git_demo.git
+
+2. Open the project:
+
+   cd git_demo
+
+3. Install dependencies:
+
+   npm install
+
+4. Run the application:
+
+   npm run dev
+
+## GitHub Repository
+
+https://github.com/Putta-Paandu/git_demo
